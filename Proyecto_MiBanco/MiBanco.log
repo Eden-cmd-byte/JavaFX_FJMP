@@ -1,0 +1,6 @@
+[2026-05-28 19:31:42] Cuenta: SISTEMA | Operacion: Archivo MiBanco.db no encontrado. Se creara uno nuevo al guardar.
+[2026-05-28 19:32:10] Cuenta: 1500 | Operacion: CUENTA CREADA. Titular: Pablito | Saldo Inicial: $50.5
+[2026-05-28 19:32:39] Cuenta: 1500 | Operacion: RETIRO EXITOSO: -$50.0 | Nuevo Saldo: $0.5
+[2026-05-28 19:32:53] Cuenta: 1500 | Operacion: DEPOSITO EXITOSO: +$15000.0 | Nuevo Saldo: $15000.5
+[2026-05-28 19:33:04] Cuenta: SISTEMA | Operacion: Todas las cuentas fueron respaldadas en MiBanco.db
+[2026-05-28 19:33:04] Cuenta: SISTEMA | Operacion: Cierre de sesion seguro. Base de datos actualizada de forma exitosa.
